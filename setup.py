@@ -4,7 +4,7 @@ import setuptools
 
 setup(
     name='jalali_core',
-    version='1.0.0',
+    version='1.0.1',
     packages=['jalali_core', ],
     license='LGPL',
     platforms='any',
@@ -23,5 +23,6 @@ setup(
         "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
     ],
 )
