@@ -1,16 +1,21 @@
-from distutils.core import setup
+from pathlib import Path
 
-import setuptools
+from setuptools import setup
+
+README = Path(__file__).resolve().parent / "README.md"
 
 setup(
     name='jalali_core',
     version='1.0.1',
     packages=['jalali_core', ],
-    license='LGPL',
+    license='LGPL-2.1-or-later',
+    license_files=['LICENSE'],
     platforms='any',
     author='Milad Rastian',
     author_email='eslashmili@gmail.com',
     description=("a Gregorian to Jalali and inverse date convertor"),
+    long_description=README.read_text(encoding="utf-8"),
+    long_description_content_type="text/markdown",
     url="https://github.com/slashmili/jalali-core",
     python_requires=">=3.8",
     classifiers=[

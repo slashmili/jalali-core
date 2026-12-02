@@ -17,7 +17,7 @@ Features
 - Accurate and lightweight algorithm, no third‑party dependencies
 - Suitable for resource‑limited environments
 - Access to Jalali month lengths via a static list `j_days_in_month`
-- Licensed under **LGPL** – safe for commercial use (with reciprocity)
+- Licensed under **LGPL-2.1-or-later**
 
 Installation
 ------------
@@ -34,7 +34,7 @@ Usage
 
 First, import the main classes and constant:
 
----python
+```python
 from jalali_core import GregorianToJalali, JalaliToGregorian, j_days_in_month
 ```
 
@@ -68,17 +68,23 @@ days_esfand = j_days_in_month[11]     # 29
 
 Note: The list is zero‑based. Month number m (1‑12) corresponds to index m-1.
 
-Project Structure
+License
+-------
 
----
+jalali-core is distributed under the GNU Lesser General Public License,
+version 2.1 or (at your option) any later version (LGPL-2.1-or-later).
+See the [LICENSE](https://github.com/slashmili/jalali-core/blob/main/LICENSE)
+file for the full license text.
 
-```bash
-jalali-core/
-├── jalali_core/
-│   └── __init__.py      # Core conversion logic
-├── .github/             # GitHub Actions config (if any)
-├── .gitignore
-├── LICENSE              # LGPL license text
-├── README.rst           # This file
-└── setup.py             # Installation script
-```
+Acknowledgments
+---------------
+
+The Gregorian and Jalali conversion algorithms are based on FarsiWeb's
+[jalali.c](http://www.farsiweb.info/jalali/jalali.c) library, as recorded in
+the source file's copyright notice:
+
+- Copyright (C) 2001 Roozbeh Pournader
+- Copyright (C) 2001 Mohammad Toossi
+- Copyright (C) 2003–2011 Parspooyesh Fanavar
+
+Thanks to the original authors for their work on these conversion algorithms.
